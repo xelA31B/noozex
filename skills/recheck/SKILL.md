@@ -7,7 +7,7 @@ description: >
   changed", "check the cache", scheduled re-checks, or /noozex:recheck. Also triggers in Russian
   ("перепроверь идею", "что изменилось на рынке", "проверь кеш") and Hungarian.
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Noozex — re-check
@@ -16,9 +16,9 @@ Markets move: a rejected idea can open up, an active one can get crowded. Re-che
 
 ## Steps
 
-1. Pick the ideas (shell: `python3 "${CLAUDE_PLUGIN_ROOT}/scripts/portfolio.py" show <name>`, `due`, or `list cache`; without a shell, ask the user to paste the entries).
+1. Pick the ideas from `noozex/portfolio.json` (a named idea, ideas whose `next_recheck` has come, or the `cache` section); without file access, ask the user to paste the entries.
 2. For each idea:
-   - run the research engine again with the same keywords (`research.py scan …`, plus `pricing-history` for the main competitors' pricing pages and `wiki` for interest), or the web-search fallbacks without a shell;
+   - fetch the same free data sources again with the same keywords (`idea-check` skill, `references/sources.md`), plus the Internet Archive pricing-page history for the main competitors and Wikipedia pageviews for interest; use the web-search fallbacks if the fetch tool refuses API URLs;
    - compare with the stored `signals` and `competitors`: mention trend, ratings counts, stars, prices, new entrants, shutdowns;
    - at least 3 web searches focused on what changed: new competitors, big players launching the same thing, price moves, new rules.
 3. Report per idea, in the user's language:
@@ -31,7 +31,7 @@ Markets move: a rejected idea can open up, an active one can get crowded. Re-che
 - If it moves up: the way in now.
 ```
 
-4. Ask which changes to apply. Apply only the approved ones with `upsert` (`{"id": …, "score": …, "tier": …, "signals": {…}, "checked": true, "reason": "re-check: …"}`). For ideas with no change, update only the check date and signals (`{"id": …, "signals": {…}, "checked": true}`) — bookkeeping, not a judgment.
+4. Ask which changes to apply. Apply only the approved ones in `portfolio.json` (score, tier, signals, `checked_at`, `next_recheck`, a history entry with "re-check: …" as the reason), following `../portfolio/references/portfolio-format.md`. For ideas with no change, update only `signals`, `checked_at` and `next_recheck` — bookkeeping, not a judgment.
 
 ## Rules
 

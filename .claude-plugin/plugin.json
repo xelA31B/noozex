@@ -1,7 +1,7 @@
 {
   "name": "noozex",
   "displayName": "Noozex",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Startup idea decision engine: checks an idea against the live market with free public data (Hacker News, App Store, GitHub, Stack Exchange, news coverage, Wikipedia interest, web archive, competitor pricing pages), scores it 0–10 with evidence strength and a build tier 1–5, shows how to enter the niche, and keeps your idea portfolio with a cache and scheduled re-checks. Free public data, no sign-up.",
   "author": {
     "name": "Noozex"

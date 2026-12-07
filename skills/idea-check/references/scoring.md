@@ -1,6 +1,6 @@
 # Scoring rubric
 
-Score each factor 0–10 using the anchors below, then weight. Each factor score must cite at least one piece of evidence from this check (engine result, fetched page or search result with URL); a factor with no evidence is scored conservatively (at most 4) and marked **unverified**.
+Score each factor 0–10 using the anchors below, then weight. Each factor score must cite at least one piece of evidence from this check (API result, fetched page or search result with URL); a factor with no evidence is scored conservatively (at most 4) and marked **unverified**.
 
 | Factor | Weight | 9–10 | 6–8 | 3–5 | 0–2 |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Total = Σ(weight × factor score), rounded to 0.5.
 
 ## Evidence strength
 
-Count the independent sources that returned usable evidence in this check (engine sources with status OK, competitor pages opened, review pages read).
+Count the independent sources that returned usable evidence in this check (data sources with status OK, competitor pages opened, review pages read).
 
 | Strength | Rule | How to show the verdict |
 |---|---|---|

@@ -17,7 +17,7 @@ Not a chatbot opinion: every number has a source and a date, every verdict state
 /plugin install noozex@noozex
 ```
 
-No accounts or sign-up. The research engine and the portfolio need `python3` (preinstalled on macOS and most Linux).
+No accounts or sign-up, nothing to install beyond the plugin.
 
 ## Commands
 
@@ -34,7 +34,7 @@ You can also just describe an idea in plain words, in any language — the skill
 
 ## Where the evidence comes from
 
-Free, no sign-up, queried directly by the built-in research engine (`scripts/research.py`, Python standard library only):
+Free, no sign-up — Claude queries their public APIs directly during a check:
 
 | Source | What it adds |
 |---|---|
@@ -72,12 +72,12 @@ On first use Noozex asks three questions — budget, skills, market and who pays
 
 ## Where it works best
 
-- **Claude Code or the Claude desktop app with a project folder:** full experience — the research engine queries all sources directly, and the portfolio is saved in your folder.
-- **Claude app on web or phone:** checks run with web search instead of the engine, and the portfolio is kept in the conversation (or in a spreadsheet or document if your Claude offers them). The report says which sources could not be queried.
+- **Claude Code or the Claude desktop app with a project folder:** full experience — Claude queries all sources directly, and the portfolio is saved in your folder.
+- **Claude app on web or phone:** some apps refuse direct API addresses; checks then run with web search, and the portfolio is kept in the conversation (or in a spreadsheet or document if your Claude offers them). The report says which sources could not be queried.
 
 ## Your data
 
-Everything stays in your project folder: `noozex/portfolio.json` (source of truth, with a `.bak` copy), `noozex/PORTFOLIO.md` (readable version) and `noozex/cache/` (public data cached for 24 hours). The engine contacts only the public services listed above, sends only your search keywords, and never runs anything it downloads. Noozex records an idea or a change **only after you approve it**.
+Everything stays in your project folder: `noozex/portfolio.json` (source of truth, with a `.bak` copy), and `noozex/PORTFOLIO.md` (readable version). During a check Claude contacts only the public services listed above and sends only your search keywords; the plugin runs no code. Noozex records an idea or a change **only after you approve it**.
 
 ## Reports
 
@@ -87,7 +87,7 @@ Concise, in the language of your request, presented as a branded HTML report whe
 
 - Scores are judgment backed by evidence, not a forecast. A 3/10 idea can still win with the right angle — that is why every report includes a way in.
 - Public data has blind spots (private revenue, closed communities, non-English markets). Noozex says what it could not verify.
-- Free services have rate limits (for example about 20 App Store and 10 GitHub searches a minute); the engine paces requests and caches results.
+- Free services have rate limits (for example about 20 App Store and 10 GitHub searches a minute); Noozex keeps requests to a few per source.
 
 ## Version history
 
