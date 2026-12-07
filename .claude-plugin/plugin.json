@@ -1,0 +1,29 @@
+{
+  "name": "noozex",
+  "displayName": "Noozex",
+  "version": "0.2.0",
+  "description": "Startup idea decision engine: checks an idea against the live market with free public data (Hacker News, App Store, GitHub, Stack Exchange, news coverage, Wikipedia interest, web archive, competitor pricing pages), scores it 0–10 with evidence strength and a build tier 1–5, shows how to enter the niche, and keeps your idea portfolio with a cache and scheduled re-checks. Free public data, no sign-up.",
+  "author": {
+    "name": "Noozex"
+  },
+  "homepage": "https://github.com/xelA31B/noozex",
+  "repository": "https://github.com/xelA31B/noozex",
+  "documentationUrl": "https://github.com/xelA31B/noozex#readme",
+  "supportUrl": "https://github.com/xelA31B/noozex/issues",
+  "privacyPolicyUrl": "https://github.com/xelA31B/noozex/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/xelA31B/noozex/blob/main/TERMS.md",
+  "license": "MIT",
+  "keywords": [
+    "startup",
+    "idea-validation",
+    "market-research",
+    "competitors",
+    "demand-signals",
+    "hacker-news",
+    "app-store",
+    "portfolio",
+    "founders",
+    "indie-hackers"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
